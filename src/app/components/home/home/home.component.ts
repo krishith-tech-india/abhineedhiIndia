@@ -5,9 +5,9 @@ import { NumbersComponent } from '../numbers/numbers.component';
 import { CastingSamplesComponent } from '../casting-samples/casting-samples.component';
 import { TeamComponent } from '../team/team.component';
 import { VideoComponent } from '../video/video.component';
-import { ClientsComponent } from '../clients/clients.component';
 import { FooterComponent } from '../../common/footer/footer.component';
 import { WhatWeDoComponent } from '../what-we-do/what-we-do.component';
+import { ClientsComponent } from '../clients/clients.component';
 
 @Component({
   selector: 'app-home',

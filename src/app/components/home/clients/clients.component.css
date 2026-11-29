@@ -1,12 +1,37 @@
-.logos{
+
+.client-slider{
     display: flex;
     align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    /* flex-direction: row; */
+    flex-direction: column;
+    padding: 20px 0;
 }
 
-.logos img{
+.client-slider-heading{
+    font-size: 50px;
+    color: #a9997a;
+    margin: 20px;
+}
+.client-slider-images-parent{
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: rgb(38, 57, 77) 0px 0px 30px -10px;
+    width: 100%;
+}
+
+.client-slider-images-overflow-hidden
+{
+    overflow: hidden;
+    width: 90%;
+}
+
+.client-slider-images{
+    display: flex;
+    width: 90%;
+}
+
+.client-slider-images img{
     width: 15%;
     aspect-ratio: 3/2;
     object-fit: contain;
@@ -14,17 +39,42 @@
     mix-blend-mode: darken;
 }
 
-.client-content{
-    display: flex;
-    /* align-items: center; */
-    justify-content: space-around;
-    flex-wrap: wrap;
-    /* max-width: 525px; */
+.slide-Direct-clients{
+    animation: slide-Direct-clients 20s infinite;
+    animation-timing-function: linear;
+    /* animation: name duration timing-function delay iteration-count direction fill-mode; */
 }
 
-.client-type-section{
-    max-width: 50%;
-    min-width: 300px;
-    text-align: center;
-    color: #a9997a;
+.slide-Our-clients{
+    transform: translatex(-3000px);
+    animation: slide-Our-clients 60s infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes slide-Direct-clients {
+    90%{
+        transform: translatex(-1000px);
+    }
+    100%{
+        transform: translatex(0px);
+    }
+}
+
+@keyframes slide-Our-clients {
+    80%{
+        transform: translatex(0px);
+    }
+    100%{
+        transform: translatex(-3000px);
+    }
+}
+
+@media screen and (max-width:700px) {
+
+    .client-slider{
+        padding: unset;
+    }
+    .client-slider-heading{
+        font-size: 30px ;
+    }
 }

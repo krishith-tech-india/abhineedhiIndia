@@ -5,6 +5,7 @@ import { ContactusComponent } from './components/contactus/contactus/contactus.c
 import { FacilitiesComponent } from './components/facilities/facilities/facilities.component';
 import { ServiceComponent } from './components/service/service/service.component';
 import { BrchureComponent } from './components/brchure/brchure.component';
+import { ClientsComponent } from './components/clients/clients/clients.component';
 
 export const routes: Routes = [
     {path: 'home', component: HomeComponent},
@@ -13,6 +14,7 @@ export const routes: Routes = [
     {path: 'facilities', component: FacilitiesComponent},
     {path: 'service', component: ServiceComponent},
     {path: 'brchure', component: BrchureComponent},
+    {path: 'clients', component: ClientsComponent},
     { path: '',   redirectTo: '/home', pathMatch: 'full' },
     { path: '**', redirectTo: '/home' }
 ];

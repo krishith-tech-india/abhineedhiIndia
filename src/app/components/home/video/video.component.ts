@@ -13,4 +13,8 @@ export class VideoComponent {
   constructor(library: FaIconLibrary) {
     library.addIconPacks(fas)
   }
+
+  // showvideo(default_element:HTMLElement, videoElement: HTMLElement){
+  //     default_element.style.display = 'none'
+  // }
 }

@@ -1,7 +1,12 @@
 <div class="nav-container" appObserveElement (isIntersecting)="onElementIntersecting($event,'animate__fadeInDown')">
     <div class="nav-menu">
-        
-
+        <div class="menu-bar" (click)="toggleResponsiveMenu()">
+            <fa-icon [icon]="'bars'"></fa-icon>
+        </div>
+        <div class="nav-comapny-name">
+            <div class="nav-comapny-name-heading">Abhinitee India</div>
+            <div class="nav-comapny-name-Profile">High pressure die casting dies (HPDC)</div>
+        </div>
         <div class="content-menu-container">
             <div class="nav-slogan">
                 <img src="/assets/Images/Abhinitee Design/top-removebg-preview.png">
@@ -36,10 +41,6 @@
                 <img [src]="media">
             </div>
         </div> -->
-
-        <div class="menu-bar" (click)="toggleResponsiveMenu()">
-            <fa-icon [icon]="'bars'"></fa-icon>
-        </div>
 
         <div class="menu-logo">
             <div class="menu-logo-image-parent">

@@ -126,6 +126,29 @@
     display: flex;
 }
 
+.nav-comapny-name{
+    min-width: 20%;
+    padding: 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.nav-comapny-name-heading{
+    text-transform: uppercase;
+    color: #fe0001;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 4px black;
+}
+
+.nav-comapny-name-Profile{
+    text-transform: capitalize;
+    font-weight: 600;
+}
+
 @media screen and (max-width:700px) {
     .contact-us-information .address{
         width: 100%;

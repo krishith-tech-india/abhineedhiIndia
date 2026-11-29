@@ -6,10 +6,41 @@
     box-shadow: rgb(38, 57, 77) 20px 30px 30px -10px;
 }
 
+.nav-comapny-name{
+    height: 100%;
+    min-width: 25%;
+    padding: 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: "EB Garamond", serif;
+}
+
+.nav-comapny-name-heading{
+    text-transform: uppercase;
+    color: #fe0001;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 4px black;
+}
+
+.nav-comapny-name-Profile{
+    text-transform: capitalize;
+    font-weight: 600;
+}
+
 .nav-slogan{
-    background-color: #a9997a;
+    /* background: linear-gradient(to right, #75ced8, #3e7ab6); */
+    background-color: #00184a;
     display: flex;
     justify-content: center;
+    padding: 3px 10px;
+}
+
+.nav-slogan img{
+    filter: drop-shadow(0px 0px 5px #000000);
 }
 .nav-menu {
     background-color: white;
@@ -22,7 +53,7 @@
 
 .menu-logo-image-parent{
     width: fit-content;
-    border: 3px solid #a9997a;
+    border: 3px solid #3498DB;
     padding: 0 10px;
     border-radius: 20px;
 }
@@ -37,7 +68,7 @@
 }
 
 .menu-logo-text{
-    color: #a9997a;
+    color: #3498DB;
     font-weight: 900;
 }
 .menu-logo img{
@@ -100,7 +131,7 @@
 }
 
 .content-menu-parent:hover .content-menu{
-    background-color: #a9997a;
+    background-color: #3498DB;
     color: white;
 }
 
@@ -230,9 +261,31 @@
         display: none;
     }
     .menu-logo{
-        width: 20%;
+        width: 25%;
+        text-align: unset;
+        min-width: unset;
     }
+
+    .menu-logo-text{
+        font-size: 10px;
+    }
+    
     .menu-bar {
         display: block;
+        width: 15%;
+        font-size: 30px;
+    }
+
+    .nav-comapny-name{
+        width: 60%;
+        padding: 0;
+    }
+
+    .nav-comapny-name-heading{
+        font-size: 20px;
+    }
+    
+    .nav-comapny-name-Profile{
+        font-size: 10px;
     }
 }

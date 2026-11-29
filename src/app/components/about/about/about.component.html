@@ -14,6 +14,21 @@
             <app-quality [quality]="'Own know-how'" appObserveElement (isIntersecting)="onElementIntersecting($event,'animate__fadeInDown')"></app-quality>
             <app-quality [quality]="'Easy availability of resources in DIY stores'" appObserveElement (isIntersecting)="onElementIntersecting($event,'animate__fadeInRight')"></app-quality>
         </div>
+    </div>
+    <div class="about-our-managing-directors-container">
+        <div class="about-our-managing-directors-container-card" *ngFor="let director of directors">
+            <app-about-our-managing-directors
+                [designation] = "director.designation"
+                [Name] = "director.Name"
+                [Education] = "director.Education"
+                [Age] = "director.Age"
+                [Spe] = "director.Spe"
+                [Img] = "director.Img"
+                [Achievements] = "director.Achievements"            
+            ></app-about-our-managing-directors>
+        </div>
+    </div>
+    <div class="about-content">
         <app-cards></app-cards>
     </div>
 </div >

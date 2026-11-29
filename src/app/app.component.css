@@ -32,82 +32,73 @@
 
 /* Hide scrollbar for Chrome, Safari and Opera */
 .main-area::-webkit-scrollbar {
-    display: none;
+	display: none;
 }
 
-.opposites {
-    position: relative;
-    width: 60px;
-    height: 60px;
-  }
-  .opposites {
-    animation: opposites 2.5s ease-out 0s infinite;  
-  }
-  .tl, .tr, .br, .bl {
-    width: 30px;
-    height: 30px;
+.menu-logo-image-parent{
+    width: fit-content;
+    border: 3px solid #3498DB;
+    padding: 0 10px;
+    border-radius: 20px;
+}
+
+.menu-logo {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+	animation: scale 2s infinite;
+}
+
+.menu-logo img{
+	padding: 20px;
+    height: 200px;
+    filter: drop-shadow(4px 4px 1px rgb(38, 57, 77));
+}
+
+.menu-logo-text{
+    color: #3498DB;
+    font-weight: 900;
+	margin: 20px;
+	font-size: 30px;
+}
+  
+.loading-overlay {
+    min-height: 100vh;
+    min-width: 100vw;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+	align-items: center;
+    background: #262626;
     position: absolute;
-  }
-  .tl, .tr {
-    top: 0; 
-  }
-  .tr, .br {
-    left: 30px; 
-  }
-  .tl, .br {
-    animation: tlbr 2.5s ease-out 0s infinite;
-  }
-  .br, .bl {
-    top: 30px; 
-  }
-  .tl, .bl {
-    left: 0; 
-  }
-  .tr, .bl {
-    animation: trbl 2.5s ease-out 0s infinite;
-  }
-  .tl {
-    background: red;
-    transform-origin: bottom right;
-  }
-  .tr {
-    background: green; 
-    transform-origin: bottom left;
-  }
-  .br {
-    background: dodgerblue; 
-    transform-origin: top left;
-  }
-  .bl {
-    background: gold; 
-    transform-origin: top right;
-  }
-  
-  @keyframes tlbr {
-    0% {transform: rotate(0);}
-    20% {transform: rotate(90deg);}
-    40% {transform: rotate(90deg);}
-    60% {transform: rotate(0);}
-  }
-  @keyframes trbl {
-    20% {transform: rotate(0);}
-    40% {transform: rotate(90deg);}
-    60% {transform: rotate(90deg);}
-    80% {transform: rotate(0);}
-  }
-  @keyframes opposites {
-    80% {transform: rotate(0deg);}
-    100% {transform: rotate(360deg);}
-  }
-  
-  
-  .loading-overlay {
-      min-height: 100vh;
-      min-width: 100vw;
-      z-index: 1000;
-      display: grid;
-      place-items: center;
-      background: #262626;
-      position: absolute;
-  }
-  
+	flex-direction: column;
+}
+
+@media screen and (max-width:700px) {
+	
+	.menu-logo img{
+		padding: 10px;
+		height: 100px;
+	}
+
+	.menu-logo-text{
+		font-size: 18px;
+		margin: 10px;
+	}
+}
+
+@keyframes scale {
+	25% {
+		transform: scale(1.1);
+	}
+	50% {
+		transform: scale(1);
+	}
+	75% {
+		transform: scale(1.1);
+	}
+	100%{
+		transform: scale(1);
+	}
+}

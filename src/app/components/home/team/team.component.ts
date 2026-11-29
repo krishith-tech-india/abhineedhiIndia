@@ -22,83 +22,8 @@ export class TeamComponent {
   team: any[] = [
     {
       name: "MR. JITENDRA INGALE",
-      description: "C.E.O. & DIRECTOR",
-      url: 'https://inoxceramic.in/wp-content/uploads/2022/08/2-2-360x576.png',
-      socialProfile: 
-      [
-        {
-          icon:"insta",
-          url: "/assets/Images/social-media-logo/insta_logo.svg"
-        },
-        {
-          icon:"facebook",
-          url: "/assets/Images/social-media-logo/facebook_logo.svg"
-        },
-        {
-          icon:"whatsapp",
-          url: "/assets/Images/social-media-logo/whatsapp_logo.svg"
-        },
-        {
-          icon:"linkedin",
-          url: "/assets/Images/social-media-logo/linkedin_logo.svg"
-        }
-      ],
-      animation: 'animate__fadeInLeft'
-    },
-    {
-      name: "MR. NITEEN JADHAV",
-      description: "MANAGING DIRECTOR",
-      url: 'https://inoxceramic.in/wp-content/uploads/2022/08/2-2-360x576.png',
-      socialProfile: 
-      [
-        {
-          icon:"insta",
-          url: "/assets/Images/social-media-logo/insta_logo.svg"
-        },
-        {
-          icon:"facebook",
-          url: "/assets/Images/social-media-logo/facebook_logo.svg"
-        },
-        {
-          icon:"whatsapp",
-          url: "/assets/Images/social-media-logo/whatsapp_logo.svg"
-        },
-        {
-          icon:"linkedin",
-          url: "/assets/Images/social-media-logo/linkedin_logo.svg"
-        }
-      ],
-      animation: 'animate__fadeInDown'
-    },
-    {
-      name: "MISS. VIDULA AHER",
       description: "DIRECTOR",
-      url: 'https://inoxceramic.in/wp-content/uploads/2022/08/2-2-360x576.png',
-      socialProfile: 
-      [
-        {
-          icon:"insta",
-          url: "/assets/Images/social-media-logo/insta_logo.svg"
-        },
-        {
-          icon:"facebook",
-          url: "/assets/Images/social-media-logo/facebook_logo.svg"
-        },
-        {
-          icon:"whatsapp",
-          url: "/assets/Images/social-media-logo/whatsapp_logo.svg"
-        },
-        {
-          icon:"linkedin",
-          url: "/assets/Images/social-media-logo/linkedin_logo.svg"
-        }
-      ],
-      animation: 'animate__fadeInRight'
-    },
-    {
-      name: "MR. HARISH SHRIRAO",
-      description: "DIRECTOR",
-      url: 'https://inoxceramic.in/wp-content/uploads/2022/08/2-2-360x576.png',
+      url: '/assets/Images/Director/Mr.JitendraIngale.jpg',
       socialProfile: 
       [
         {
@@ -123,7 +48,7 @@ export class TeamComponent {
     {
       name: "MR. MANGESH THORAT",
       description: "DIRECTOR",
-      url: 'https://inoxceramic.in/wp-content/uploads/2022/08/2-2-360x576.png',
+      url: '/assets/Images/Director/Mr.MangeshThorat2.jpg',
       socialProfile: 
       [
         {
@@ -146,9 +71,59 @@ export class TeamComponent {
       animation: 'animate__fadeInDown'
     },
     {
-      name: "MR. PARAMJEET SINGH",
-      description: "DESIGN DIRECTOR",
-      url: 'https://inoxceramic.in/wp-content/uploads/2022/08/2-2-360x576.png',
+      name: "MR. NITEEN JADHAV",
+      description: "MANAGING DIRECTOR",
+      url: '/assets/Images/Director/Mr.NiteenJadhav.jpg',
+      socialProfile: 
+      [
+        {
+          icon:"insta",
+          url: "/assets/Images/social-media-logo/insta_logo.svg"
+        },
+        {
+          icon:"facebook",
+          url: "/assets/Images/social-media-logo/facebook_logo.svg"
+        },
+        {
+          icon:"whatsapp",
+          url: "/assets/Images/social-media-logo/whatsapp_logo.svg"
+        },
+        {
+          icon:"linkedin",
+          url: "/assets/Images/social-media-logo/linkedin_logo.svg"
+        }
+      ],
+      animation: 'animate__fadeInDown'
+    },
+    {
+      name: "MR. HARISH SHRIRAO",
+      description: "DIRECTOR",
+      url: '/assets/Images/Director/Mr.HarishShrirao.jpg',
+      socialProfile: 
+      [
+        {
+          icon:"insta",
+          url: "/assets/Images/social-media-logo/insta_logo.svg"
+        },
+        {
+          icon:"facebook",
+          url: "/assets/Images/social-media-logo/facebook_logo.svg"
+        },
+        {
+          icon:"whatsapp",
+          url: "/assets/Images/social-media-logo/whatsapp_logo.svg"
+        },
+        {
+          icon:"linkedin",
+          url: "/assets/Images/social-media-logo/linkedin_logo.svg"
+        }
+      ],
+      animation: 'animate__fadeInLeft'
+    },
+    {
+      name: "MISS. VIDULA AHER",
+      description: "DIRECTOR",
+      url: '/assets/Images/Director/vidhulaaahir.jpg',
       socialProfile: 
       [
         {
@@ -170,6 +145,7 @@ export class TeamComponent {
       ],
       animation: 'animate__fadeInRight'
     }
+    
   ]
 
   socialMediaUrl: string[] = [

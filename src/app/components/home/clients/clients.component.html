@@ -1,11 +1,17 @@
-<div class="client-container">
-    <app-section [heading]="'CLIENTS'" [description]="''" appObserveElement (isIntersecting)="onElementIntersecting($event,'animate__fadeInDown')"></app-section>
-    <div class="client-content">
-        <div class="client-type-section" *ngFor="let client of clients" appObserveElement (isIntersecting)="onElementIntersecting($event, client.animation)">
-            <h1>{{client.heading}}</h1>
-            <div class="logos">
-                <img [src]="url" *ngFor="let url of client.clientUrls"/>
+
+<div class="client-slider-container">
+    <div class="client-slider" *ngFor="let type of clients">
+        <div class="client-slider-heading">
+            {{type.heading}}
+        </div>
+        <div class="client-slider-images-parent">
+            <!-- <app-left-arrow></app-left-arrow> -->
+            <div class="client-slider-images-overflow-hidden">
+                <div class="client-slider-images slide-{{type.heading}}">
+                    <img [src]="url" *ngFor="let url of type.clientUrls">
+                </div>
             </div>
+            <!-- <app-right-arrow></app-right-arrow> -->
         </div>
     </div>
 </div>

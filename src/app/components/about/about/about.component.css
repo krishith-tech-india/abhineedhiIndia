@@ -5,14 +5,16 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    width: 100%;
 }
 
 .about-content{
-    max-width: 80%;
+    width: 80%;
 }
 
 .about-introducton{
     margin: 100px 0px;
+    font-family: "EB Garamond", serif;
 }
 
 .qualities{
@@ -20,4 +22,34 @@
     justify-content:space-around;
     margin: 100px 0px;
     flex-wrap: wrap;
+}
+
+.about-our-managing-directors-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 90%;
+}
+
+.about-our-managing-directors-container-card{
+    width: 50%;
+
+    app-about-our-managing-directors{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media screen and (max-width:700px) {
+    .about-our-managing-directors-container-card {
+        width: 100%;
+    }
+
+    .about-our-managing-directors-container-card{    
+        app-about-our-managing-directors{
+            justify-content: flex-end;
+        }
+    }
 }

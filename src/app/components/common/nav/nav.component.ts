@@ -50,18 +50,18 @@ export class NavComponent {
           queryParam: "HPDC",
           subMenuList: [{}]
         },
-        {
-          name: "LPDC (Low pressure die casting)",
-          link: "/service",
-          queryParam: "LPDC",
-          subMenuList: [{}]
-        },
-        {
-          name: "GDC (Gravity die casting)",
-          link: "/service",
-          queryParam: "GDC",
-          subMenuList: [{}]
-        },
+        // {
+        //   name: "LPDC (Low pressure die casting)",
+        //   link: "/service",
+        //   queryParam: "LPDC",
+        //   subMenuList: [{}]
+        // },
+        // {
+        //   name: "GDC (Gravity die casting)",
+        //   link: "/service",
+        //   queryParam: "GDC",
+        //   subMenuList: [{}]
+        // },
         // {
         //   name: "Sand Casting",
         //   link: "/service",
@@ -93,6 +93,11 @@ export class NavComponent {
         //   subMenuList: [{}]
         // },
       ]
+    },
+    {
+      name: "Clients",
+      link: "/clients",
+      subMenuList: []
     },
     {
       name: "Contact Us",

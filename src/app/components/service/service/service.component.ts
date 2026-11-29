@@ -20,8 +20,7 @@ export class ServiceComponent implements OnInit{
       heading: "OUR PRODUCTS AND SERVICES",
       title: "HPDC (High pressure die casting)",
       description : [
-        "We Design and manufactures the We do Design and Manufactures the Casting Dies (GDC, LPDC & HPDC), Assemble dies & shell core boxes with finest quality.",
-        "We use authenticated material like, Orvar, Dievar, Doosan, Bohler as a die material on customers choice , follow the standard cycle of roughing , drill & tapping, vacuum hardening cycle , finishing , EDM, wire cut , (in stage inspections) , die spotting , polishing , dismantling ,stress relieving final assembly and dispatch"
+        "Our expertise lies in the design and manufacture of high-quality casting dies (GDC, LPDC & HPDC) as well as the assembly of dies & shell core boxes. We are committed to using only authenticated materials such as Orvar, Dievar, Doosan, and Bohler for the die material, tailored to meet our customers' specific needs. Our meticulous process adheres to the standard cycle of roughing, drilling & tapping, vacuum hardening, finishing, EDM, wire cutting, in-stage inspections, die spotting, polishing, dismantling, stress relieving, final assembly, and dispatch."
       ],
       productImageList : [
         {

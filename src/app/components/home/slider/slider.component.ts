@@ -35,9 +35,10 @@ export class SliderComponent implements OnInit, OnDestroy{
   }
 
   ngOnInit() : void{
-    window.setInterval(this.func,10000)
+    this.intervalId = window.setInterval(this.func,10000)
   }
 
   ngOnDestroy(): void {
+    clearInterval(this.intervalId)
   }
 }
