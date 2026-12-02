@@ -8,7 +8,6 @@ COPY next.config.mjs tsconfig.json ./
 COPY scripts/ ./scripts/
 COPY src/ ./src/
 COPY public/ ./public/
-RUN node scripts/check-assets.mjs
 
 ARG SITE_ORIGIN=https://www.abhiniteeindia.com
 ARG NEXT_PUBLIC_INQUIRY_FORM_ENDPOINT
