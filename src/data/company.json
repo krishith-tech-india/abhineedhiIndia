@@ -1,0 +1,290 @@
+{
+  "leadership": [
+    {
+      "asset": "105",
+      "name": "Vidula Aher",
+      "role": "CFO & Director"
+    },
+    {
+      "asset": "108",
+      "name": "Mangesh Thorat",
+      "role": "Managing Director"
+    },
+    {
+      "asset": "107",
+      "name": "Jitendra Ingale",
+      "role": "CEO & Director"
+    },
+    {
+      "asset": "106",
+      "name": "Harish Shrirao",
+      "role": "COO & Director"
+    },
+    {
+      "asset": "109",
+      "name": "Niteen Jadhav",
+      "role": "CTO & Director"
+    },
+    {
+      "asset": "110",
+      "name": "Paramjeet Singh",
+      "role": "CTO–Design & Director"
+    }
+  ],
+  "clients": [
+    {
+      "asset": "007",
+      "name": "Baxy"
+    },
+    {
+      "asset": "008",
+      "name": "Rockman"
+    },
+    {
+      "asset": "009",
+      "name": "Craftsman Automation"
+    },
+    {
+      "asset": "010",
+      "name": "Ashley Alteams"
+    },
+    {
+      "asset": "011",
+      "name": "Endurance"
+    },
+    {
+      "asset": "012",
+      "name": "Jaya Hind"
+    },
+    {
+      "asset": "013",
+      "name": "Alicon"
+    },
+    {
+      "asset": "014",
+      "name": "Uno Minda"
+    },
+    {
+      "asset": "015",
+      "name": "Maxop"
+    },
+    {
+      "asset": "016",
+      "name": "Spark Minda"
+    },
+    {
+      "asset": "017",
+      "name": "Bajaj"
+    },
+    {
+      "asset": "018",
+      "name": "Kalyani Bharat Forge"
+    },
+    {
+      "asset": "019",
+      "name": "Sandhar"
+    },
+    {
+      "asset": "020",
+      "name": "Linamar"
+    },
+    {
+      "asset": "021",
+      "name": "Bronze Alu Group"
+    },
+    {
+      "asset": "022",
+      "name": "Phoenix Mecano"
+    },
+    {
+      "asset": "023",
+      "name": "Aakar Foundry"
+    },
+    {
+      "asset": "024",
+      "name": "Deksons"
+    },
+    {
+      "asset": "025",
+      "name": "Roots"
+    },
+    {
+      "asset": "026",
+      "name": "Inspiron"
+    },
+    {
+      "asset": "027",
+      "name": "Micro Turners"
+    },
+    {
+      "asset": "028",
+      "name": "Caparo"
+    },
+    {
+      "asset": "029",
+      "name": "Renuka Auto Components"
+    },
+    {
+      "asset": "030",
+      "name": "SOM"
+    },
+    {
+      "asset": "031",
+      "name": "Vanaz Engineers"
+    },
+    {
+      "asset": "032",
+      "name": "Paranjape Autocast"
+    },
+    {
+      "asset": "033",
+      "name": "Cooper Corp"
+    },
+    {
+      "asset": "034",
+      "name": "Simple"
+    },
+    {
+      "asset": "035",
+      "name": "The Metals Company"
+    },
+    {
+      "asset": "036",
+      "name": "Diesel Machinery Works"
+    }
+  ],
+  "customers": [
+    {
+      "asset": "037",
+      "name": "TVS"
+    },
+    {
+      "asset": "038",
+      "name": "Volvo"
+    },
+    {
+      "asset": "039",
+      "name": "Royal Enfield"
+    },
+    {
+      "asset": "040",
+      "name": "Mahindra"
+    },
+    {
+      "asset": "041",
+      "name": "Ford"
+    },
+    {
+      "asset": "042",
+      "name": "Hero"
+    },
+    {
+      "asset": "043",
+      "name": "Lombardini"
+    },
+    {
+      "asset": "044",
+      "name": "Eicher Tractors"
+    },
+    {
+      "asset": "045",
+      "name": "Dana"
+    },
+    {
+      "asset": "046",
+      "name": "Cummins"
+    },
+    {
+      "asset": "047",
+      "name": "Bosch"
+    },
+    {
+      "asset": "048",
+      "name": "WABCO"
+    },
+    {
+      "asset": "049",
+      "name": "Harley-Davidson"
+    },
+    {
+      "asset": "050",
+      "name": "IC Bus, a Navistar company"
+    },
+    {
+      "asset": "051",
+      "name": "IKCO"
+    },
+    {
+      "asset": "052",
+      "name": "Mega Motors"
+    },
+    {
+      "asset": "053",
+      "name": "Daimler"
+    },
+    {
+      "asset": "054",
+      "name": "Eicher"
+    },
+    {
+      "asset": "055",
+      "name": "Eaton"
+    },
+    {
+      "asset": "056",
+      "name": "Iveco"
+    },
+    {
+      "asset": "057",
+      "name": "VM Motori"
+    },
+    {
+      "asset": "058",
+      "name": "BorgWarner"
+    },
+    {
+      "asset": "059",
+      "name": "Piaggio"
+    },
+    {
+      "asset": "060",
+      "name": "Honda"
+    },
+    {
+      "asset": "061",
+      "name": "Arctic Cat"
+    },
+    {
+      "asset": "063",
+      "name": "Stellantis"
+    },
+    {
+      "asset": "064",
+      "name": "Tata"
+    },
+    {
+      "asset": "065",
+      "name": "Kawasaki"
+    },
+    {
+      "asset": "066",
+      "name": "JCB"
+    },
+    {
+      "asset": "067",
+      "name": "Rotex"
+    },
+    {
+      "asset": "068",
+      "name": "Valeo"
+    },
+    {
+      "asset": "069",
+      "name": "VE Commercial Vehicles"
+    },
+    {
+      "asset": "070",
+      "name": "KSPG Automotive"
+    }
+  ]
+}

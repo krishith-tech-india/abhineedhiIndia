@@ -1,0 +1,146 @@
+[
+  {
+    "process": "gdc",
+    "asset": "071",
+    "name": "Battery Box",
+    "tooling": "battery-box-745"
+  },
+  {
+    "process": "gdc",
+    "asset": "072",
+    "name": "Charge Air Housing",
+    "tooling": "charge-air-housing"
+  },
+  {
+    "process": "gdc",
+    "asset": "073",
+    "name": "Compressor Housing",
+    "tooling": "compressor-housing"
+  },
+  {
+    "process": "gdc",
+    "asset": "074",
+    "name": "Cylinder Head",
+    "tooling": "cylinder-head-389"
+  },
+  {
+    "process": "gdc",
+    "asset": "075",
+    "name": "Octane Valve",
+    "tooling": "octane-valve"
+  },
+  {
+    "process": "gdc",
+    "asset": "076",
+    "name": "Swing Arm",
+    "tooling": "swing-arm"
+  },
+  {
+    "process": "hpdc",
+    "asset": "077",
+    "name": "Cover Magneto (212 × 157 × 85)",
+    "tooling": "cover-magneto-212"
+  },
+  {
+    "process": "hpdc",
+    "asset": "078",
+    "name": "Cover Magneto (258 × 180 × 70)",
+    "tooling": "cover-magneto-258"
+  },
+  {
+    "process": "hpdc",
+    "asset": "079",
+    "name": "Crankcase RH",
+    "tooling": "crankcase-477"
+  },
+  {
+    "process": "hpdc",
+    "asset": "080",
+    "name": "Cylinder Block",
+    "tooling": "cylinder-block"
+  },
+  {
+    "process": "hpdc",
+    "asset": "081",
+    "name": "Frame End Housing",
+    "tooling": "frame-end-housing"
+  },
+  {
+    "process": "hpdc",
+    "asset": "082",
+    "name": "Gear Box Housing",
+    "tooling": "gear-box"
+  },
+  {
+    "process": "hpdc",
+    "asset": "158",
+    "name": "Intake Manifold",
+    "tooling": "intake-manifold"
+  },
+  {
+    "process": "hpdc",
+    "asset": "084",
+    "name": "Motor Stator",
+    "tooling": "motor-stator"
+  },
+  {
+    "process": "hpdc",
+    "asset": "085",
+    "name": "Pillion Handle",
+    "tooling": "pillion-handle"
+  },
+  {
+    "process": "hpdc",
+    "asset": "086",
+    "name": "Rocker Cover",
+    "tooling": "6d-rocker-cover"
+  },
+  {
+    "process": "hpdc",
+    "asset": "087",
+    "name": "RTR Cover",
+    "tooling": null
+  },
+  {
+    "process": "hpdc",
+    "asset": "164",
+    "name": "XS Bracket",
+    "tooling": "xs-bracket"
+  },
+  {
+    "process": "lpdc",
+    "asset": "089",
+    "name": "Alloy Wheel",
+    "tooling": "alloy-wheel"
+  },
+  {
+    "process": "lpdc",
+    "asset": "090",
+    "name": "Bearing Carrier",
+    "tooling": "bearing-carrier"
+  },
+  {
+    "process": "lpdc",
+    "asset": "091",
+    "name": "Cover",
+    "tooling": "cover"
+  },
+  {
+    "process": "lpdc",
+    "asset": "092",
+    "name": "Cross Member",
+    "tooling": "cross-member"
+  },
+  {
+    "process": "lpdc",
+    "asset": "093",
+    "name": "Cylinder Head",
+    "tooling": "cylinder-head"
+  },
+  {
+    "process": "lpdc",
+    "asset": "094",
+    "name": "Front Housing",
+    "tooling": "front-housing"
+  }
+]

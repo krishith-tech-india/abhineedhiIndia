@@ -1,0 +1,1131 @@
+{
+  "001": {
+    "src": "/media/Achievement/001-2-cavity-crankcase-die-1600t-team.webp",
+    "width": 1280,
+    "height": 820,
+    "source": "Extracted Images/Achievement/2_cavity_crankcase_die_1600t_team.png",
+    "small": "/media/Achievement/001-2-cavity-crankcase-die-1600t-team-760.webp"
+  },
+  "002": {
+    "src": "/media/Achievement/002-ather-electric-bike-450-detail.webp",
+    "width": 713,
+    "height": 535,
+    "source": "Extracted Images/Achievement/ather_electric_bike_450_detail.jpg"
+  },
+  "003": {
+    "src": "/media/Achievement/003-ather-electric-bike-450.webp",
+    "width": 587,
+    "height": 456,
+    "source": "Extracted Images/Achievement/ather_electric_bike_450.jpg"
+  },
+  "004": {
+    "src": "/media/Certifications/004-01-iso-9001-2015.webp",
+    "width": 637,
+    "height": 910,
+    "source": "Extracted Images/Certifications/01_iso_9001_2015.jpg"
+  },
+  "005": {
+    "src": "/media/Certifications/005-02-zed-gold.webp",
+    "width": 637,
+    "height": 910,
+    "source": "Extracted Images/Certifications/02_zed_gold.jpg"
+  },
+  "006": {
+    "src": "/media/Certifications/006-03-zed-silver.webp",
+    "width": 637,
+    "height": 910,
+    "source": "Extracted Images/Certifications/03_zed_silver.jpg"
+  },
+  "007": {
+    "src": "/media/Clients/Clients/007-01-baxy.webp",
+    "width": 253,
+    "height": 154,
+    "source": "Extracted Images/Clients/Clients/01_baxy.png"
+  },
+  "008": {
+    "src": "/media/Clients/Clients/008-02-rockman.webp",
+    "width": 222,
+    "height": 122,
+    "source": "Extracted Images/Clients/Clients/02_rockman.png"
+  },
+  "009": {
+    "src": "/media/Clients/Clients/009-03-craftsman-automation.webp",
+    "width": 265,
+    "height": 107,
+    "source": "Extracted Images/Clients/Clients/03_craftsman_automation.png"
+  },
+  "010": {
+    "src": "/media/Clients/Clients/010-04-ashley-alteams.webp",
+    "width": 252,
+    "height": 86,
+    "source": "Extracted Images/Clients/Clients/04_ashley_alteams.png"
+  },
+  "011": {
+    "src": "/media/Clients/Clients/011-05-endurance.webp",
+    "width": 212,
+    "height": 212,
+    "source": "Extracted Images/Clients/Clients/05_endurance.png"
+  },
+  "012": {
+    "src": "/media/Clients/Clients/012-06-jaya-hind.webp",
+    "width": 230,
+    "height": 218,
+    "source": "Extracted Images/Clients/Clients/06_jaya_hind.png"
+  },
+  "013": {
+    "src": "/media/Clients/Clients/013-07-alicon.webp",
+    "width": 253,
+    "height": 63,
+    "source": "Extracted Images/Clients/Clients/07_alicon.png"
+  },
+  "014": {
+    "src": "/media/Clients/Clients/014-08-uno-minda.webp",
+    "width": 271,
+    "height": 129,
+    "source": "Extracted Images/Clients/Clients/08_uno_minda.png"
+  },
+  "015": {
+    "src": "/media/Clients/Clients/015-09-maxop.webp",
+    "width": 265,
+    "height": 113,
+    "source": "Extracted Images/Clients/Clients/09_maxop.png"
+  },
+  "016": {
+    "src": "/media/Clients/Clients/016-10-spark-minda.webp",
+    "width": 264,
+    "height": 147,
+    "source": "Extracted Images/Clients/Clients/10_spark_minda.png"
+  },
+  "017": {
+    "src": "/media/Clients/Clients/017-11-bajaj.webp",
+    "width": 137,
+    "height": 164,
+    "source": "Extracted Images/Clients/Clients/11_bajaj.png"
+  },
+  "018": {
+    "src": "/media/Clients/Clients/018-12-kalyani-bharat-forge.webp",
+    "width": 246,
+    "height": 246,
+    "source": "Extracted Images/Clients/Clients/12_kalyani_bharat_forge.png"
+  },
+  "019": {
+    "src": "/media/Clients/Clients/019-13-sandhar.webp",
+    "width": 206,
+    "height": 61,
+    "source": "Extracted Images/Clients/Clients/13_sandhar.png"
+  },
+  "020": {
+    "src": "/media/Clients/Clients/020-14-linamar.webp",
+    "width": 146,
+    "height": 160,
+    "source": "Extracted Images/Clients/Clients/14_linamar.png"
+  },
+  "021": {
+    "src": "/media/Clients/Clients/021-15-bronze-alu-group.webp",
+    "width": 268,
+    "height": 227,
+    "source": "Extracted Images/Clients/Clients/15_bronze_alu_group.png"
+  },
+  "022": {
+    "src": "/media/Clients/Clients/022-16-phoenix-mecano.webp",
+    "width": 200,
+    "height": 59,
+    "source": "Extracted Images/Clients/Clients/16_phoenix_mecano.png"
+  },
+  "023": {
+    "src": "/media/Clients/Clients/023-17-aakar-foundry.webp",
+    "width": 225,
+    "height": 73,
+    "source": "Extracted Images/Clients/Clients/17_aakar_foundry.png"
+  },
+  "024": {
+    "src": "/media/Clients/Clients/024-18-deksons.webp",
+    "width": 253,
+    "height": 151,
+    "source": "Extracted Images/Clients/Clients/18_deksons.png"
+  },
+  "025": {
+    "src": "/media/Clients/Clients/025-19-roots.webp",
+    "width": 111,
+    "height": 72,
+    "source": "Extracted Images/Clients/Clients/19_roots.png"
+  },
+  "026": {
+    "src": "/media/Clients/Clients/026-20-inspiron.webp",
+    "width": 249,
+    "height": 243,
+    "source": "Extracted Images/Clients/Clients/20_inspiron.png"
+  },
+  "027": {
+    "src": "/media/Clients/Clients/027-21-micro-turners.webp",
+    "width": 155,
+    "height": 112,
+    "source": "Extracted Images/Clients/Clients/21_micro_turners.png"
+  },
+  "028": {
+    "src": "/media/Clients/Clients/028-22-caparo.webp",
+    "width": 253,
+    "height": 100,
+    "source": "Extracted Images/Clients/Clients/22_caparo.png"
+  },
+  "029": {
+    "src": "/media/Clients/Clients/029-23-renuka-auto-components.webp",
+    "width": 239,
+    "height": 129,
+    "source": "Extracted Images/Clients/Clients/23_renuka_auto_components.png"
+  },
+  "030": {
+    "src": "/media/Clients/Clients/030-24-som.webp",
+    "width": 239,
+    "height": 248,
+    "source": "Extracted Images/Clients/Clients/24_som.png"
+  },
+  "031": {
+    "src": "/media/Clients/Clients/031-25-vanaz-engineers.webp",
+    "width": 174,
+    "height": 68,
+    "source": "Extracted Images/Clients/Clients/25_vanaz_engineers.png"
+  },
+  "032": {
+    "src": "/media/Clients/Clients/032-26-paranjape-autocast.webp",
+    "width": 273,
+    "height": 182,
+    "source": "Extracted Images/Clients/Clients/26_paranjape_autocast.png"
+  },
+  "033": {
+    "src": "/media/Clients/Clients/033-27-cooper-corp.webp",
+    "width": 200,
+    "height": 200,
+    "source": "Extracted Images/Clients/Clients/27_cooper_corp.png"
+  },
+  "034": {
+    "src": "/media/Clients/Clients/034-28-simple.webp",
+    "width": 229,
+    "height": 147,
+    "source": "Extracted Images/Clients/Clients/28_simple.png"
+  },
+  "035": {
+    "src": "/media/Clients/Clients/035-29-the-metals-company.webp",
+    "width": 229,
+    "height": 72,
+    "source": "Extracted Images/Clients/Clients/29_the_metals_company.png"
+  },
+  "036": {
+    "src": "/media/Clients/Clients/036-30-diesel-machinery-works.webp",
+    "width": 291,
+    "height": 60,
+    "source": "Extracted Images/Clients/Clients/30_diesel_machinery_works.png"
+  },
+  "037": {
+    "src": "/media/Clients/End%20Customers/037-01-tvs.webp",
+    "width": 257,
+    "height": 223,
+    "source": "Extracted Images/Clients/End Customers/01_tvs.png"
+  },
+  "038": {
+    "src": "/media/Clients/End%20Customers/038-02-volvo.webp",
+    "width": 187,
+    "height": 162,
+    "source": "Extracted Images/Clients/End Customers/02_volvo.png"
+  },
+  "039": {
+    "src": "/media/Clients/End%20Customers/039-03-royal-enfield.webp",
+    "width": 268,
+    "height": 174,
+    "source": "Extracted Images/Clients/End Customers/03_royal_enfield.png"
+  },
+  "040": {
+    "src": "/media/Clients/End%20Customers/040-04-twin-peaks-emblem.webp",
+    "width": 272,
+    "height": 133,
+    "source": "Extracted Images/Clients/End Customers/04_twin_peaks_emblem.png"
+  },
+  "041": {
+    "src": "/media/Clients/End%20Customers/041-05-ford.webp",
+    "width": 236,
+    "height": 74,
+    "source": "Extracted Images/Clients/End Customers/05_ford.png"
+  },
+  "042": {
+    "src": "/media/Clients/End%20Customers/042-06-hero.webp",
+    "width": 186,
+    "height": 179,
+    "source": "Extracted Images/Clients/End Customers/06_hero.png"
+  },
+  "043": {
+    "src": "/media/Clients/End%20Customers/043-07-lombardini.webp",
+    "width": 142,
+    "height": 96,
+    "source": "Extracted Images/Clients/End Customers/07_lombardini.png"
+  },
+  "044": {
+    "src": "/media/Clients/End%20Customers/044-08-eicher-tractors.webp",
+    "width": 244,
+    "height": 179,
+    "source": "Extracted Images/Clients/End Customers/08_eicher_tractors.png"
+  },
+  "045": {
+    "src": "/media/Clients/End%20Customers/045-09-dana.webp",
+    "width": 242,
+    "height": 110,
+    "source": "Extracted Images/Clients/End Customers/09_dana.png"
+  },
+  "046": {
+    "src": "/media/Clients/End%20Customers/046-10-cummins.webp",
+    "width": 163,
+    "height": 142,
+    "source": "Extracted Images/Clients/End Customers/10_cummins.png"
+  },
+  "047": {
+    "src": "/media/Clients/End%20Customers/047-11-bosch.webp",
+    "width": 190,
+    "height": 162,
+    "source": "Extracted Images/Clients/End Customers/11_bosch.png"
+  },
+  "048": {
+    "src": "/media/Clients/End%20Customers/048-12-wabco.webp",
+    "width": 214,
+    "height": 50,
+    "source": "Extracted Images/Clients/End Customers/12_wabco.png"
+  },
+  "049": {
+    "src": "/media/Clients/End%20Customers/049-13-harley-davidson.webp",
+    "width": 268,
+    "height": 153,
+    "source": "Extracted Images/Clients/End Customers/13_harley_davidson.png"
+  },
+  "050": {
+    "src": "/media/Clients/End%20Customers/050-14-navistar-company-shield.webp",
+    "width": 229,
+    "height": 238,
+    "source": "Extracted Images/Clients/End Customers/14_navistar_company_shield.png"
+  },
+  "051": {
+    "src": "/media/Clients/End%20Customers/051-15-ikco.webp",
+    "width": 208,
+    "height": 194,
+    "source": "Extracted Images/Clients/End Customers/15_ikco.png"
+  },
+  "052": {
+    "src": "/media/Clients/End%20Customers/052-16-mega-motors.webp",
+    "width": 260,
+    "height": 105,
+    "source": "Extracted Images/Clients/End Customers/16_mega_motors.png"
+  },
+  "053": {
+    "src": "/media/Clients/End%20Customers/053-17-daimler.webp",
+    "width": 155,
+    "height": 72,
+    "source": "Extracted Images/Clients/End Customers/17_daimler.png"
+  },
+  "054": {
+    "src": "/media/Clients/End%20Customers/054-18-eicher.webp",
+    "width": 119,
+    "height": 66,
+    "source": "Extracted Images/Clients/End Customers/18_eicher.png"
+  },
+  "055": {
+    "src": "/media/Clients/End%20Customers/055-19-eaton.webp",
+    "width": 190,
+    "height": 119,
+    "source": "Extracted Images/Clients/End Customers/19_eaton.png"
+  },
+  "056": {
+    "src": "/media/Clients/End%20Customers/056-20-iveco.webp",
+    "width": 196,
+    "height": 96,
+    "source": "Extracted Images/Clients/End Customers/20_iveco.png"
+  },
+  "057": {
+    "src": "/media/Clients/End%20Customers/057-21-vm-motori.webp",
+    "width": 238,
+    "height": 195,
+    "source": "Extracted Images/Clients/End Customers/21_vm_motori.png"
+  },
+  "058": {
+    "src": "/media/Clients/End%20Customers/058-22-borgwarner-1.webp",
+    "width": 257,
+    "height": 76,
+    "source": "Extracted Images/Clients/End Customers/22_borgwarner_1.png"
+  },
+  "059": {
+    "src": "/media/Clients/End%20Customers/059-23-piaggio.webp",
+    "width": 187,
+    "height": 141,
+    "source": "Extracted Images/Clients/End Customers/23_piaggio.png"
+  },
+  "060": {
+    "src": "/media/Clients/End%20Customers/060-24-honda.webp",
+    "width": 106,
+    "height": 106,
+    "source": "Extracted Images/Clients/End Customers/24_honda.png"
+  },
+  "061": {
+    "src": "/media/Clients/End%20Customers/061-25-arctic-cat.webp",
+    "width": 223,
+    "height": 89,
+    "source": "Extracted Images/Clients/End Customers/25_arctic_cat.png"
+  },
+  "063": {
+    "src": "/media/Clients/End%20Customers/063-27-stellantis.webp",
+    "width": 253,
+    "height": 179,
+    "source": "Extracted Images/Clients/End Customers/27_stellantis.png"
+  },
+  "064": {
+    "src": "/media/Clients/End%20Customers/064-28-tata.webp",
+    "width": 196,
+    "height": 180,
+    "source": "Extracted Images/Clients/End Customers/28_tata.png"
+  },
+  "065": {
+    "src": "/media/Clients/End%20Customers/065-29-kawasaki.webp",
+    "width": 207,
+    "height": 146,
+    "source": "Extracted Images/Clients/End Customers/29_kawasaki.png"
+  },
+  "066": {
+    "src": "/media/Clients/End%20Customers/066-30-jcb.webp",
+    "width": 223,
+    "height": 125,
+    "source": "Extracted Images/Clients/End Customers/30_jcb.png"
+  },
+  "067": {
+    "src": "/media/Clients/End%20Customers/067-31-rotex.webp",
+    "width": 232,
+    "height": 122,
+    "source": "Extracted Images/Clients/End Customers/31_rotex.png"
+  },
+  "068": {
+    "src": "/media/Clients/End%20Customers/068-32-valeo.webp",
+    "width": 201,
+    "height": 95,
+    "source": "Extracted Images/Clients/End Customers/32_valeo.png"
+  },
+  "069": {
+    "src": "/media/Clients/End%20Customers/069-33-ve-commercial-vehicles.webp",
+    "width": 328,
+    "height": 64,
+    "source": "Extracted Images/Clients/End Customers/33_ve_commercial_vehicles.png"
+  },
+  "070": {
+    "src": "/media/Clients/End%20Customers/070-34-kspg-automotive.webp",
+    "width": 280,
+    "height": 98,
+    "source": "Extracted Images/Clients/End Customers/34_kspg_automotive.png"
+  },
+  "071": {
+    "src": "/media/Component_Gallery/component%20gallery/GDC/BATTERY%20BOX/071-battery-box.webp",
+    "width": 467,
+    "height": 405,
+    "source": "Extracted Images/Component_Gallery/component gallery/GDC/BATTERY BOX/battery_box.png"
+  },
+  "072": {
+    "src": "/media/Component_Gallery/component%20gallery/GDC/CHARGE%20AIR%20HOUSING/072-charge-air-housing.webp",
+    "width": 560,
+    "height": 358,
+    "source": "Extracted Images/Component_Gallery/component gallery/GDC/CHARGE AIR HOUSING/charge_air_housing.png"
+  },
+  "073": {
+    "src": "/media/Component_Gallery/component%20gallery/GDC/COMPRESSOR%20HOUSING/073-compressor-housing.webp",
+    "width": 332,
+    "height": 228,
+    "source": "Extracted Images/Component_Gallery/component gallery/GDC/COMPRESSOR HOUSING/compressor_housing.png"
+  },
+  "074": {
+    "src": "/media/Component_Gallery/component%20gallery/GDC/CYLINDER%20HEAD/074-cylinder-head.webp",
+    "width": 345,
+    "height": 203,
+    "source": "Extracted Images/Component_Gallery/component gallery/GDC/CYLINDER HEAD/cylinder_head.png"
+  },
+  "075": {
+    "src": "/media/Component_Gallery/component%20gallery/GDC/OCTANE%20VALVE/075-octane-valve.webp",
+    "width": 479,
+    "height": 306,
+    "source": "Extracted Images/Component_Gallery/component gallery/GDC/OCTANE VALVE/octane_valve.png"
+  },
+  "076": {
+    "src": "/media/Component_Gallery/component%20gallery/GDC/SWING%20ARM/076-swing-arm.webp",
+    "width": 431,
+    "height": 248,
+    "source": "Extracted Images/Component_Gallery/component gallery/GDC/SWING ARM/swing_arm.png"
+  },
+  "077": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/COVER%20MAGNETO/077-cover-magneto-1.webp",
+    "width": 665,
+    "height": 579,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/COVER MAGNETO/cover_magneto_1.png"
+  },
+  "078": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/COVER%20MAGNETO/078-cover-magneto-2.webp",
+    "width": 508,
+    "height": 389,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/COVER MAGNETO/cover_magneto_2.png"
+  },
+  "079": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/CRANKCASE%20RH/079-crankcase-rh.webp",
+    "width": 500,
+    "height": 449,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/CRANKCASE RH/crankcase_rh.png"
+  },
+  "080": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/CYLINDER%20BLOCK/080-cylinder-block.webp",
+    "width": 424,
+    "height": 353,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/CYLINDER BLOCK/cylinder_block.png"
+  },
+  "081": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/FRAME%20END%20HOUSING/081-frame-end-housing.webp",
+    "width": 659,
+    "height": 368,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/FRAME END HOUSING/frame_end_housing.png"
+  },
+  "082": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/GEAR%20BOX%20HOUSING/082-gear-box-housing.webp",
+    "width": 435,
+    "height": 307,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/GEAR BOX HOUSING/gear_box_housing.png"
+  },
+  "083": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/INTAKE%20MANIFOLD/083-intake-manifold.webp",
+    "width": 616,
+    "height": 218,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/INTAKE MANIFOLD/intake_manifold.png"
+  },
+  "084": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/MOTOR%20STATOR/084-motor-stator.webp",
+    "width": 652,
+    "height": 518,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/MOTOR STATOR/motor_stator.png"
+  },
+  "085": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/PILLION%20HANDLE/085-pillion-handle.webp",
+    "width": 711,
+    "height": 399,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/PILLION HANDLE/pillion_handle.png"
+  },
+  "086": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/ROCKER%20COVER/086-rocker-cover.webp",
+    "width": 424,
+    "height": 566,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/ROCKER COVER/rocker_cover.png"
+  },
+  "087": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/RTR%20COVER/087-rtr-cover.webp",
+    "width": 368,
+    "height": 422,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/RTR COVER/rtr_cover.png"
+  },
+  "088": {
+    "src": "/media/Component_Gallery/component%20gallery/HPDC/XS%20BRACKET/088-xs-bracket.webp",
+    "width": 568,
+    "height": 216,
+    "source": "Extracted Images/Component_Gallery/component gallery/HPDC/XS BRACKET/xs_bracket.png"
+  },
+  "089": {
+    "src": "/media/Component_Gallery/component%20gallery/LPDC/ALLOY%20WHEEL/089-alloy-wheel.webp",
+    "width": 431,
+    "height": 418,
+    "source": "Extracted Images/Component_Gallery/component gallery/LPDC/ALLOY WHEEL/alloy_wheel.png"
+  },
+  "090": {
+    "src": "/media/Component_Gallery/component%20gallery/LPDC/BEARING%20CARRIER/090-bearing-carrier.webp",
+    "width": 367,
+    "height": 344,
+    "source": "Extracted Images/Component_Gallery/component gallery/LPDC/BEARING CARRIER/bearing_carrier.png"
+  },
+  "091": {
+    "src": "/media/Component_Gallery/component%20gallery/LPDC/COVER/091-cover.webp",
+    "width": 576,
+    "height": 262,
+    "source": "Extracted Images/Component_Gallery/component gallery/LPDC/COVER/cover.png"
+  },
+  "092": {
+    "src": "/media/Component_Gallery/component%20gallery/LPDC/CROSS%20MEMBER/092-cross-member.webp",
+    "width": 590,
+    "height": 234,
+    "source": "Extracted Images/Component_Gallery/component gallery/LPDC/CROSS MEMBER/cross_member.png"
+  },
+  "093": {
+    "src": "/media/Component_Gallery/component%20gallery/LPDC/CYLINDER%20HEAD/093-cylinder-head.webp",
+    "width": 446,
+    "height": 429,
+    "source": "Extracted Images/Component_Gallery/component gallery/LPDC/CYLINDER HEAD/cylinder_head.png"
+  },
+  "094": {
+    "src": "/media/Component_Gallery/component%20gallery/LPDC/FRONT%20HOUSING/094-front-housing.webp",
+    "width": 548,
+    "height": 442,
+    "source": "Extracted Images/Component_Gallery/component gallery/LPDC/FRONT HOUSING/front_housing.png"
+  },
+  "100": {
+    "src": "/media/CSR%20Activities/100-05-community-event.webp",
+    "width": 753,
+    "height": 409,
+    "source": "Extracted Images/CSR Activities/05_community_event.png"
+  },
+  "101": {
+    "src": "/media/CSR%20Activities/101-06-tree-planting-with-children.webp",
+    "width": 437,
+    "height": 387,
+    "source": "Extracted Images/CSR Activities/06_tree_planting_with_children.png"
+  },
+  "102": {
+    "src": "/media/CSR%20Activities/102-07-food-distribution.webp",
+    "width": 436,
+    "height": 387,
+    "source": "Extracted Images/CSR Activities/07_food_distribution.png"
+  },
+  "103": {
+    "src": "/media/CSR%20Activities/103-08-classroom-session.webp",
+    "width": 850,
+    "height": 377,
+    "source": "Extracted Images/CSR Activities/08_classroom_session.png"
+  },
+  "104": {
+    "src": "/media/CSR%20Activities/104-09-health-camp-distribution.webp",
+    "width": 850,
+    "height": 372,
+    "source": "Extracted Images/CSR Activities/09_health_camp_distribution.png"
+  },
+  "105": {
+    "src": "/media/Directors/105-miss-vidula-aher.webp",
+    "width": 282,
+    "height": 241,
+    "source": "Extracted Images/Directors/Miss. Vidula Aher.jpg"
+  },
+  "106": {
+    "src": "/media/Directors/106-mr-harish-shrirao.webp",
+    "width": 283,
+    "height": 242,
+    "source": "Extracted Images/Directors/Mr. Harish Shrirao.jpg"
+  },
+  "107": {
+    "src": "/media/Directors/107-mr-jitendra-ingale.webp",
+    "width": 282,
+    "height": 243,
+    "source": "Extracted Images/Directors/Mr. Jitendra Ingale.jpg"
+  },
+  "108": {
+    "src": "/media/Directors/108-mr-mangesh-thorat.webp",
+    "width": 281,
+    "height": 245,
+    "source": "Extracted Images/Directors/Mr. Mangesh Thorat.jpg"
+  },
+  "109": {
+    "src": "/media/Directors/109-mr-niteen-jadhav.webp",
+    "width": 283,
+    "height": 239,
+    "source": "Extracted Images/Directors/Mr. Niteen Jadhav.jpg"
+  },
+  "110": {
+    "src": "/media/Directors/110-mr-paramjeet-singh.webp",
+    "width": 285,
+    "height": 246,
+    "source": "Extracted Images/Directors/Mr. Paramjeet Singh.jpg"
+  },
+  "111": {
+    "src": "/media/GDC_Dies/GDC%20Dies/BATTERY%20BOX%20(690X417X192%20%7C%207.09KG)/111-battery-box-bg-image-1.webp",
+    "width": 578,
+    "height": 377,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/BATTERY BOX (690X417X192 | 7.09KG)/BG Image 1.png"
+  },
+  "112": {
+    "src": "/media/GDC_Dies/GDC%20Dies/BATTERY%20BOX%20(690X417X192%20%7C%207.09KG)/112-battery-box-tool-image.webp",
+    "width": 414,
+    "height": 301,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/BATTERY BOX (690X417X192 | 7.09KG)/Tool Image.png"
+  },
+  "113": {
+    "src": "/media/GDC_Dies/GDC%20Dies/BATTERY%20BOX%20(745X695X210%20%7C%2021.28%20KG)/113-battery-box-bg-image-1.webp",
+    "width": 757,
+    "height": 455,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/BATTERY BOX (745X695X210 | 21.28 KG)/BG Image 1.jpg"
+  },
+  "115": {
+    "src": "/media/GDC_Dies/GDC%20Dies/CASE%20BOTTOM%20(281X79X49%20%7C%200.585%20KG)/115-case-bottom-bg-image-1.webp",
+    "width": 694,
+    "height": 337,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/CASE BOTTOM (281X79X49 | 0.585 KG)/BG Image 1.jpg"
+  },
+  "116": {
+    "src": "/media/GDC_Dies/GDC%20Dies/CASE%20BOTTOM%20(281X79X49%20%7C%200.585%20KG)/116-case-bottom-tool-image.webp",
+    "width": 182,
+    "height": 237,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/CASE BOTTOM (281X79X49 | 0.585 KG)/Tool Image.png"
+  },
+  "117": {
+    "src": "/media/GDC_Dies/GDC%20Dies/CHARGE%20AIR%20HOUSING%20(973X151X122%20%7C%206.00KG)/117-charge-air-housing-bg-image-1.webp",
+    "width": 582,
+    "height": 401,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/CHARGE AIR HOUSING (973X151X122 | 6.00KG)/BG Image 1.jpg"
+  },
+  "119": {
+    "src": "/media/GDC_Dies/GDC%20Dies/COMPRESSOR%20HOUSING%20(262X252X96%20%7C%204.12%20KG)/119-compressor-housing-bg-image-1.webp",
+    "width": 673,
+    "height": 411,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/COMPRESSOR HOUSING (262X252X96 | 4.12 KG)/BG Image 1.jpg"
+  },
+  "120": {
+    "src": "/media/GDC_Dies/GDC%20Dies/COMPRESSOR%20HOUSING%20(262X252X96%20%7C%204.12%20KG)/120-compressor-housing-tool-image.webp",
+    "width": 386,
+    "height": 228,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/COMPRESSOR HOUSING (262X252X96 | 4.12 KG)/Tool Image.png"
+  },
+  "121": {
+    "src": "/media/GDC_Dies/GDC%20Dies/CYLINDER%20HEAD%20(389X210X128%20%7C%209.35%20KG)/121-cylinder-head-bg-image-1.webp",
+    "width": 626,
+    "height": 624,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/CYLINDER HEAD (389X210X128 | 9.35 KG)/BG Image 1.jpg"
+  },
+  "123": {
+    "src": "/media/GDC_Dies/GDC%20Dies/CYLINDER%20HEAD%20(392X212X131%20%7C%209.61%20KG)/123-cylinder-head-bg-image-1.webp",
+    "width": 681,
+    "height": 459,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/CYLINDER HEAD (392X212X131 | 9.61 KG)/BG Image 1.jpg"
+  },
+  "124": {
+    "src": "/media/GDC_Dies/GDC%20Dies/CYLINDER%20HEAD%20(392X212X131%20%7C%209.61%20KG)/124-cylinder-head-tool-image.webp",
+    "width": 346,
+    "height": 197,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/CYLINDER HEAD (392X212X131 | 9.61 KG)/Tool Image.png"
+  },
+  "125": {
+    "src": "/media/GDC_Dies/GDC%20Dies/OCTANE%20VALVE%20(901X591X183%20%7C%2020.75%20KG)/125-octane-valve-bg-image-1.webp",
+    "width": 567,
+    "height": 425,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/OCTANE VALVE (901X591X183 | 20.75 KG)/BG Image 1.jpg"
+  },
+  "127": {
+    "src": "/media/GDC_Dies/GDC%20Dies/REAR%20FRAME%20(427X233X134%20%7C%201.31%20KG)/127-rear-frame-bg-image-1.webp",
+    "width": 495,
+    "height": 371,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/REAR FRAME (427X233X134 | 1.31 KG)/BG Image 1.jpg"
+  },
+  "128": {
+    "src": "/media/GDC_Dies/GDC%20Dies/REAR%20FRAME%20(427X233X134%20%7C%201.31%20KG)/128-rear-frame-tool-image.webp",
+    "width": 272,
+    "height": 226,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/REAR FRAME (427X233X134 | 1.31 KG)/Tool Image.png"
+  },
+  "129": {
+    "src": "/media/GDC_Dies/GDC%20Dies/SWING%20ARM%20(682X308X211%20%7C%205.35%20KG)/129-swing-arm-bg-image-1.webp",
+    "width": 425,
+    "height": 220,
+    "source": "Extracted Images/GDC_Dies/GDC Dies/SWING ARM (682X308X211 | 5.35 KG)/BG Image 1.jpg"
+  },
+  "131": {
+    "src": "/media/HPDC%20Dies/6D%20ROCKER%20COVER%20(752X147X83%20%7C%202.45%20KG)/131-6d-rocker-cover-bg-image-1.webp",
+    "width": 681,
+    "height": 338,
+    "source": "Extracted Images/HPDC Dies/6D ROCKER COVER (752X147X83 | 2.45 KG)/BG Image 1.jpg"
+  },
+  "132": {
+    "src": "/media/HPDC%20Dies/6D%20ROCKER%20COVER%20(752X147X83%20%7C%202.45%20KG)/132-6d-rocker-cover-casting.webp",
+    "width": 317,
+    "height": 423,
+    "source": "Extracted Images/HPDC Dies/6D ROCKER COVER (752X147X83 | 2.45 KG)/Tool Image.png"
+  },
+  "144": {
+    "src": "/media/HPDC%20Dies/COVER%20MAGNETO%20(212X157X85%20%7C%200.723%20KG)/144-cover-magneto-212-die.webp",
+    "width": 805,
+    "height": 466,
+    "source": "Extracted Images/HPDC Dies/COVER MAGNETO (212X157X85 | 0.723 KG)/BG Image 1.png"
+  },
+  "145": {
+    "src": "/media/HPDC%20Dies/COVER%20MAGNETO%20(212X157X85%20%7C%200.723%20KG)/145-cover-magneto-212-casting.webp",
+    "width": 399,
+    "height": 397,
+    "source": "Extracted Images/HPDC Dies/COVER MAGNETO (212X157X85 | 0.723 KG)/Tool Image.png"
+  },
+  "146": {
+    "src": "/media/HPDC%20Dies/COVER%20MAGNETO%20(258X180X70%20%7C%200.782%20KG)/146-cover-magneto-bg-image-1.webp",
+    "width": 334,
+    "height": 336,
+    "source": "Extracted Images/HPDC Dies/COVER MAGNETO (258X180X70 | 0.782 KG)/BG Image 1.jpg"
+  },
+  "148": {
+    "src": "/media/HPDC%20Dies/COVER%20MAGNETO%20(258X180X70%20%7C%200.782%20KG)/148-cover-magneto-258-casting.webp",
+    "width": 278,
+    "height": 213,
+    "source": "Extracted Images/HPDC Dies/COVER MAGNETO (258X180X70 | 0.782 KG)/Tool Image.png"
+  },
+  "149": {
+    "src": "/media/HPDC%20Dies/CYLINDER%20BLOCK%20(155X138X77%20%7C%201.29%20KG)/149-cylinder-block-bg-image-1.webp",
+    "width": 319,
+    "height": 338,
+    "source": "Extracted Images/HPDC Dies/CYLINDER BLOCK (155X138X77 | 1.29 KG)/BG Image 1.jpg"
+  },
+  "151": {
+    "src": "/media/HPDC%20Dies/CYLINDER%20BLOCK%20(155X138X77%20%7C%201.29%20KG)/151-cylinder-block-casting.webp",
+    "width": 258,
+    "height": 215,
+    "source": "Extracted Images/HPDC Dies/CYLINDER BLOCK (155X138X77 | 1.29 KG)/Tool Image.png"
+  },
+  "153": {
+    "src": "/media/HPDC%20Dies/FRAME%20END%20HOUSING%20(175X152X97%20%7C%200.396%20KG)/153-frame-end-housing.webp",
+    "width": 1500,
+    "height": 1129,
+    "source": "Extracted Images/HPDC Dies/FRAME END HOUSING (175X152X97 | 0.396 KG)/FRAME-END-HOUSING.jpg",
+    "small": "/media/HPDC%20Dies/FRAME%20END%20HOUSING%20(175X152X97%20%7C%200.396%20KG)/153-frame-end-housing-760.webp"
+  },
+  "154": {
+    "src": "/media/HPDC%20Dies/GEAR%20BOX%20(164X145X123%20%7C%201.595%20KG)/154-gear-box-bg-image-1.webp",
+    "width": 363,
+    "height": 337,
+    "source": "Extracted Images/HPDC Dies/GEAR BOX (164X145X123 | 1.595 KG)/BG Image 1.jpg"
+  },
+  "156": {
+    "src": "/media/HPDC%20Dies/GEAR%20BOX%20(164X145X123%20%7C%201.595%20KG)/156-gear-box-casting.webp",
+    "width": 204,
+    "height": 144,
+    "source": "Extracted Images/HPDC Dies/GEAR BOX (164X145X123 | 1.595 KG)/Tool Image.png"
+  },
+  "157": {
+    "src": "/media/HPDC%20Dies/INTAKE%20MANIFOLD%20(736X106X91%20%7C%203.56%20KG)/157-intake-manifold-die.webp",
+    "width": 1500,
+    "height": 1125,
+    "source": "Extracted Images/HPDC Dies/INTAKE MANIFOLD (736X106X91 | 3.56 KG)/INTAKE-MANIFOLD-DIE.JPG",
+    "small": "/media/HPDC%20Dies/INTAKE%20MANIFOLD%20(736X106X91%20%7C%203.56%20KG)/157-intake-manifold-die-760.webp"
+  },
+  "158": {
+    "src": "/media/HPDC%20Dies/INTAKE%20MANIFOLD%20(736X106X91%20%7C%203.56%20KG)/158-intake-manifold.webp",
+    "width": 850,
+    "height": 130,
+    "source": "Extracted Images/HPDC Dies/INTAKE MANIFOLD (736X106X91 | 3.56 KG)/INTAKE-MANIFOLD.PNG"
+  },
+  "159": {
+    "src": "/media/HPDC%20Dies/MOTOR%20STATOR%20(DIA%20205X167%20%7C%201.595%20KG)/159-motor-stator-die.webp",
+    "width": 805,
+    "height": 466,
+    "source": "Extracted Images/HPDC Dies/MOTOR STATOR (DIA 205X167 | 1.595 KG)/BG Image 1.png"
+  },
+  "160": {
+    "src": "/media/HPDC%20Dies/MOTOR%20STATOR%20(DIA%20205X167%20%7C%201.595%20KG)/160-motor-stator-casting.webp",
+    "width": 440,
+    "height": 391,
+    "source": "Extracted Images/HPDC Dies/MOTOR STATOR (DIA 205X167 | 1.595 KG)/Tool Image.png"
+  },
+  "161": {
+    "src": "/media/HPDC%20Dies/PILLION%20HANDLE%20(323X159X77%20%7C%200.727%20KG)/161-pillion-handle-die.webp",
+    "width": 805,
+    "height": 466,
+    "source": "Extracted Images/HPDC Dies/PILLION HANDLE (323X159X77 | 0.727 KG)/BG Image 1.png"
+  },
+  "162": {
+    "src": "/media/HPDC%20Dies/PILLION%20HANDLE%20(323X159X77%20%7C%200.727%20KG)/162-pillion-handle-casting.webp",
+    "width": 521,
+    "height": 327,
+    "source": "Extracted Images/HPDC Dies/PILLION HANDLE (323X159X77 | 0.727 KG)/Tool Image.png"
+  },
+  "163": {
+    "src": "/media/HPDC%20Dies/XS%20BRACKET%20(610X208X134%20%7C%202.89%20KG)/163-xs-bracket-hpdc-die.webp",
+    "width": 1067,
+    "height": 679,
+    "source": "Extracted Images/HPDC Dies/XS BRACKET (610X208X134 | 2.89 KG)/XS-BRACKET-HPDC-DIE.jpg",
+    "small": "/media/HPDC%20Dies/XS%20BRACKET%20(610X208X134%20%7C%202.89%20KG)/163-xs-bracket-hpdc-die-760.webp"
+  },
+  "164": {
+    "src": "/media/HPDC%20Dies/XS%20BRACKET%20(610X208X134%20%7C%202.89%20KG)/164-xs-bracket.webp",
+    "width": 850,
+    "height": 323,
+    "source": "Extracted Images/HPDC Dies/XS BRACKET (610X208X134 | 2.89 KG)/XS-BRACKET.PNG"
+  },
+  "166": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/ALLOY%20WHEEL%20(Dia%20461.80X153%20%7C%208.05%20KG)/166-alloy-wheel-bg-image-2.webp",
+    "width": 371,
+    "height": 336,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/ALLOY WHEEL (Dia 461.80X153 | 8.05 KG)/BG Image 2.jpg"
+  },
+  "168": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/BEARING%20CARRIER%20(193X190X96%20%7C%201.91%20KG)/168-bearing-carrier-bg-image-1.webp",
+    "width": 836,
+    "height": 590,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/BEARING CARRIER (193X190X96 | 1.91 KG)/BG Image 1.jpg"
+  },
+  "169": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/BEARING%20CARRIER%20(193X190X96%20%7C%201.91%20KG)/169-bearing-carrier-tool-image.webp",
+    "width": 431,
+    "height": 324,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/BEARING CARRIER (193X190X96 | 1.91 KG)/Tool Image.png"
+  },
+  "170": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/COVER/170-cover-bg-image-1.webp",
+    "width": 680,
+    "height": 337,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/COVER/BG Image 1.jpg"
+  },
+  "172": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/CROSS%20MEMBER%20(630X158X39%20%7C%203.87%20KG)/172-cross-member-bg-image-1.webp",
+    "width": 681,
+    "height": 394,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/CROSS MEMBER (630X158X39 | 3.87 KG)/BG Image 1.jpg"
+  },
+  "174": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/CYLINDER%20HEAD%20(146X140X167%20%7C%201.89%20KG)/174-cylinder-head-bg-image-1.webp",
+    "width": 378,
+    "height": 323,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/CYLINDER HEAD (146X140X167 | 1.89 KG)/BG Image 1.jpg"
+  },
+  "176": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/CYLINDER%20HEAD%204-CAVITY%20(175X%2060X115%20%7C%202.52%20KG)/176-cylinder-head-4-cavity-bg-image-1.webp",
+    "width": 681,
+    "height": 337,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/CYLINDER HEAD 4-CAVITY (175X 60X115 | 2.52 KG)/BG Image 1.jpg"
+  },
+  "177": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/CYLINDER%20HEAD%204-CAVITY%20(175X%2060X115%20%7C%202.52%20KG)/177-cylinder-head-4-cavity-casting.webp",
+    "width": 289,
+    "height": 277,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/CYLINDER HEAD 4-CAVITY (175X 60X115 | 2.52 KG)/Tool Image.png"
+  },
+  "178": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/FRONT%20HOUSING%20(646X515X339%20%7C%2033.11%20KG)/178-front-housing-bg-image-1.webp",
+    "width": 682,
+    "height": 338,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/FRONT HOUSING (646X515X339 | 33.11 KG)/BG Image 1.jpg"
+  },
+  "180": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/SIDE%20CHANNEL%20(731X186X99%20%7C%201.69%20KG)/180-side-channel-bg-image-1.webp",
+    "width": 354,
+    "height": 337,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/SIDE CHANNEL (731X186X99 | 1.69 KG)/BG Image 1.jpg"
+  },
+  "182": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/SIDE%20CHANNEL%20(731X186X99%20%7C%201.69%20KG)/182-side-channel-tool-image.webp",
+    "width": 447,
+    "height": 336,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/SIDE CHANNEL (731X186X99 | 1.69 KG)/Tool Image.png"
+  },
+  "183": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/SWING%20ARM%20(471X129X55%20%7C%201.20%20KG)/183-swing-arm-bg-image-1.webp",
+    "width": 616,
+    "height": 414,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/SWING ARM (471X129X55 | 1.20 KG)/BG Image 1.jpg"
+  },
+  "184": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/SWING%20ARM%20(471X129X55%20%7C%201.20%20KG)/184-swing-arm-tool-image-1.webp",
+    "width": 374,
+    "height": 127,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/SWING ARM (471X129X55 | 1.20 KG)/Tool Image 1.png"
+  },
+  "186": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/TRANSMISSION%20HOUSING%20(644X534X507%20%7C%2047.18%20KG)/186-transmission-housing-bg-image-1.webp",
+    "width": 340,
+    "height": 341,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/TRANSMISSION HOUSING (644X534X507 | 47.18 KG)/BG Image 1.png"
+  },
+  "188": {
+    "src": "/media/LPDC_Dies/LPDC%20Dies/TRANSMISSION%20HOUSING%20(644X534X507%20%7C%2047.18%20KG)/188-transmission-housing-tool-image.webp",
+    "width": 244,
+    "height": 274,
+    "source": "Extracted Images/LPDC_Dies/LPDC Dies/TRANSMISSION HOUSING (644X534X507 | 47.18 KG)/Tool Image.png"
+  },
+  "189": {
+    "src": "/media/Manufacturing_Facilities/Unit_1/189-assembly.webp",
+    "width": 1019,
+    "height": 647,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_1/assembly.jpg",
+    "small": "/media/Manufacturing_Facilities/Unit_1/189-assembly-760.webp"
+  },
+  "190": {
+    "src": "/media/Manufacturing_Facilities/Unit_1/190-cmm.webp",
+    "width": 1106,
+    "height": 737,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_1/cmm.jpg",
+    "small": "/media/Manufacturing_Facilities/Unit_1/190-cmm-760.webp"
+  },
+  "191": {
+    "src": "/media/Manufacturing_Facilities/Unit_1/191-design.webp",
+    "width": 850,
+    "height": 566,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_1/design.jpg"
+  },
+  "192": {
+    "src": "/media/Manufacturing_Facilities/Unit_1/192-die-trial-facilities.webp",
+    "width": 358,
+    "height": 239,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_1/die_trial_facilities.jpg"
+  },
+  "193": {
+    "src": "/media/Manufacturing_Facilities/Unit_1/193-edm.webp",
+    "width": 850,
+    "height": 521,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_1/edm.jpg"
+  },
+  "194": {
+    "src": "/media/Manufacturing_Facilities/Unit_1/194-simulation.webp",
+    "width": 716,
+    "height": 378,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_1/simulation.jpg"
+  },
+  "195": {
+    "src": "/media/Manufacturing_Facilities/Unit_1/195-vmc.webp",
+    "width": 1007,
+    "height": 671,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_1/vmc.jpg",
+    "small": "/media/Manufacturing_Facilities/Unit_1/195-vmc-760.webp"
+  },
+  "196": {
+    "src": "/media/Manufacturing_Facilities/Unit_1/196-wirecut.webp",
+    "width": 850,
+    "height": 518,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_1/wirecut.jpg"
+  },
+  "197": {
+    "src": "/media/Manufacturing_Facilities/Unit_2/197-3d-scanning.webp",
+    "width": 993,
+    "height": 605,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_2/3d_scanning.jpg",
+    "small": "/media/Manufacturing_Facilities/Unit_2/197-3d-scanning-760.webp"
+  },
+  "198": {
+    "src": "/media/Manufacturing_Facilities/Unit_2/198-design.webp",
+    "width": 850,
+    "height": 521,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_2/design.jpg"
+  },
+  "199": {
+    "src": "/media/Manufacturing_Facilities/Unit_2/199-die-trial-facilities.webp",
+    "width": 520,
+    "height": 346,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_2/die_trial_facilities.jpg"
+  },
+  "200": {
+    "src": "/media/Manufacturing_Facilities/Unit_2/200-edm.webp",
+    "width": 850,
+    "height": 523,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_2/edm.jpg"
+  },
+  "201": {
+    "src": "/media/Manufacturing_Facilities/Unit_2/201-simulation.webp",
+    "width": 846,
+    "height": 570,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_2/simulation.jpg"
+  },
+  "202": {
+    "src": "/media/Manufacturing_Facilities/Unit_2/202-spotting.webp",
+    "width": 993,
+    "height": 605,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_2/spotting.jpg",
+    "small": "/media/Manufacturing_Facilities/Unit_2/202-spotting-760.webp"
+  },
+  "203": {
+    "src": "/media/Manufacturing_Facilities/Unit_2/203-vmc.webp",
+    "width": 850,
+    "height": 520,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_2/vmc.jpg"
+  },
+  "204": {
+    "src": "/media/Manufacturing_Facilities/Unit_2/204-wirecut.webp",
+    "width": 850,
+    "height": 518,
+    "source": "Extracted Images/Manufacturing_Facilities/Unit_2/wirecut.jpg"
+  },
+  "205": {
+    "src": "/media/205-precision-die.webp",
+    "width": 1500,
+    "height": 906,
+    "source": "Extracted Images/precision_die.png",
+    "small": "/media/205-precision-die-760.webp"
+  },
+  "206": {
+    "src": "/media/Rewards/206-01-godrej-gold-plaque.webp",
+    "width": 563,
+    "height": 378,
+    "source": "Extracted Images/Rewards/01_godrej_gold_plaque.jpg"
+  },
+  "207": {
+    "src": "/media/Rewards/207-02-godrej-silver-plaque.webp",
+    "width": 527,
+    "height": 380,
+    "source": "Extracted Images/Rewards/02_godrej_silver_plaque.jpg"
+  },
+  "208": {
+    "src": "/media/Rewards/208-03-godrej-framed-award.webp",
+    "width": 474,
+    "height": 379,
+    "source": "Extracted Images/Rewards/03_godrej_framed_award.jpg"
+  },
+  "209": {
+    "src": "/media/Rewards/209-04-godrej-partners-meet-2017-trophy.webp",
+    "width": 349,
+    "height": 460,
+    "source": "Extracted Images/Rewards/04_godrej_partners_meet_2017_trophy.jpg"
+  },
+  "210": {
+    "src": "/media/Software/210-01-unigraphics-nx.webp",
+    "width": 710,
+    "height": 266,
+    "source": "Extracted Images/Software/01_unigraphics_nx.jpg"
+  },
+  "211": {
+    "src": "/media/Software/211-02-creo.webp",
+    "width": 606,
+    "height": 204,
+    "source": "Extracted Images/Software/02_creo.jpg"
+  },
+  "212": {
+    "src": "/media/Software/212-03-arcocad.webp",
+    "width": 494,
+    "height": 253,
+    "source": "Extracted Images/Software/03_arcocad.jpg"
+  },
+  "213": {
+    "src": "/media/Software/213-04-worknc-hexagon.webp",
+    "width": 689,
+    "height": 150,
+    "source": "Extracted Images/Software/04_worknc_hexagon.jpg"
+  },
+  "214": {
+    "src": "/media/Software/214-05-polyworks.webp",
+    "width": 709,
+    "height": 195,
+    "source": "Extracted Images/Software/05_polyworks.jpg"
+  },
+  "215": {
+    "src": "/media/Software/215-06-autodesk.webp",
+    "width": 313,
+    "height": 313,
+    "source": "Extracted Images/Software/06_autodesk.jpg"
+  },
+  "216": {
+    "src": "/media/Software/216-07-delcam-advanced-manufacturing-solutions.webp",
+    "width": 474,
+    "height": 126,
+    "source": "Extracted Images/Software/07_delcam_advanced_manufacturing_solutions.jpg"
+  },
+  "217": {
+    "src": "/media/Software/217-08-tally-erp9.webp",
+    "width": 224,
+    "height": 224,
+    "source": "Extracted Images/Software/08_tally_erp9.jpg"
+  },
+  "218": {
+    "src": "/media/Team%20Photographs/218-company-team-group-photo.webp",
+    "width": 1271,
+    "height": 635,
+    "source": "Extracted Images/Team Photographs/company_team_group_photo.jpg",
+    "small": "/media/Team%20Photographs/218-company-team-group-photo-760.webp"
+  },
+  "219": {
+    "src": "/media/Tooling%20Growth/219-tooling-growth-overview.webp",
+    "width": 844,
+    "height": 514,
+    "source": "Extracted Images/Tooling Growth/Tooling Growth Overview.jpg"
+  },
+  "applications-four-wheelers": {
+    "src": "/media/applications-four-wheelers.webp",
+    "small": "/media/applications-four-wheelers-760.webp",
+    "width": 1832,
+    "height": 1222,
+    "source": "Abhinitee India.pdf, page 3, four-wheeler diagram"
+  },
+  "applications-two-wheelers": {
+    "src": "/media/applications-two-wheelers.webp",
+    "small": "/media/applications-two-wheelers-760.webp",
+    "width": 1832,
+    "height": 1066,
+    "source": "Abhinitee India.pdf, page 3, two-wheeler diagram"
+  }
+}

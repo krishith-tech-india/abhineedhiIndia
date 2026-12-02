@@ -1,0 +1,558 @@
+{
+  "lpdc": [
+    {
+      "slug": "alloy-wheel",
+      "name": "Alloy Wheel",
+      "dimensions": "Ø461.80 × 153",
+      "mass": "8.05 kg",
+      "photos": [
+        {
+          "asset": "166",
+          "label": "Die"
+        },
+        {
+          "asset": "089",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "cylinder-head-4-cavity",
+      "name": "Cylinder Head, 4-cavity",
+      "dimensions": "175 × 60 × 115",
+      "mass": "2.52 kg",
+      "photos": [
+        {
+          "asset": "176",
+          "label": "Die"
+        },
+        {
+          "asset": "177",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "swing-arm",
+      "name": "Swing Arm",
+      "dimensions": "471 × 129 × 55",
+      "mass": "1.20 kg",
+      "photos": [
+        {
+          "asset": "183",
+          "label": "Die"
+        },
+        {
+          "asset": "184",
+          "label": "CAD view"
+        }
+      ]
+    },
+    {
+      "slug": "cover",
+      "name": "Cover",
+      "dimensions": null,
+      "mass": null,
+      "photos": [
+        {
+          "asset": "170",
+          "label": "Die"
+        },
+        {
+          "asset": "091",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "cross-member",
+      "name": "Cross Member",
+      "dimensions": "630 × 158 × 39",
+      "mass": "3.87 kg",
+      "photos": [
+        {
+          "asset": "172",
+          "label": "Die"
+        },
+        {
+          "asset": "092",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "transmission-housing",
+      "name": "Transmission Housing",
+      "dimensions": "644 × 534 × 507",
+      "mass": "47.18 kg",
+      "photos": [
+        {
+          "asset": "186",
+          "label": "Die"
+        },
+        {
+          "asset": "188",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "front-housing",
+      "name": "Front Housing",
+      "dimensions": "646 × 515 × 339",
+      "mass": "33.11 kg",
+      "photos": [
+        {
+          "asset": "178",
+          "label": "CAD view"
+        },
+        {
+          "asset": "094",
+          "label": "CAD view"
+        }
+      ]
+    },
+    {
+      "slug": "bearing-carrier",
+      "name": "Bearing Carrier",
+      "dimensions": "193 × 190 × 96",
+      "mass": "1.91 kg",
+      "photos": [
+        {
+          "asset": "168",
+          "label": "Die"
+        },
+        {
+          "asset": "169",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "side-channel",
+      "name": "Side Channel",
+      "dimensions": "731 × 186 × 99",
+      "mass": "1.69 kg",
+      "photos": [
+        {
+          "asset": "180",
+          "label": "Die"
+        },
+        {
+          "asset": "182",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "cylinder-head",
+      "name": "Cylinder Head",
+      "dimensions": "146 × 140 × 167",
+      "mass": "1.89 kg",
+      "photos": [
+        {
+          "asset": "174",
+          "label": "Die"
+        },
+        {
+          "asset": "093",
+          "label": "Casting"
+        }
+      ]
+    }
+  ],
+  "gdc": [
+    {
+      "slug": "charge-air-housing",
+      "name": "Charge Air Housing",
+      "dimensions": "973 × 151 × 122",
+      "mass": "6.00 kg",
+      "photos": [
+        {
+          "asset": "117",
+          "label": "Die"
+        },
+        {
+          "asset": "072",
+          "label": "CAD view"
+        }
+      ]
+    },
+    {
+      "slug": "battery-box-690",
+      "name": "Battery Box",
+      "dimensions": "690 × 417 × 192",
+      "mass": "7.09 kg",
+      "photos": [
+        {
+          "asset": "111",
+          "label": "Die"
+        },
+        {
+          "asset": "112",
+          "label": "CAD view"
+        }
+      ]
+    },
+    {
+      "slug": "battery-box-745",
+      "name": "Battery Box",
+      "dimensions": "745 × 695 × 210",
+      "mass": "21.28 kg",
+      "photos": [
+        {
+          "asset": "113",
+          "label": "Die"
+        },
+        {
+          "asset": "071",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "octane-valve",
+      "name": "Octane Valve",
+      "dimensions": "901 × 591 × 183",
+      "mass": "20.75 kg",
+      "photos": [
+        {
+          "asset": "125",
+          "label": "Die"
+        },
+        {
+          "asset": "075",
+          "label": "CAD view"
+        }
+      ]
+    },
+    {
+      "slug": "swing-arm",
+      "name": "Swing Arm",
+      "dimensions": "682 × 308 × 211",
+      "mass": "5.35 kg",
+      "photos": [
+        {
+          "asset": "129",
+          "label": "Die"
+        },
+        {
+          "asset": "076",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "cylinder-head-389",
+      "name": "Cylinder Head",
+      "dimensions": "389 × 210 × 128",
+      "mass": "9.35 kg",
+      "photos": [
+        {
+          "asset": "121",
+          "label": "Die"
+        },
+        {
+          "asset": "074",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "compressor-housing",
+      "name": "Compressor Housing",
+      "dimensions": "262 × 252 × 96",
+      "mass": "4.12 kg",
+      "photos": [
+        {
+          "asset": "119",
+          "label": "Die"
+        },
+        {
+          "asset": "120",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "case-bottom",
+      "name": "Case Bottom",
+      "dimensions": "281 × 79 × 49",
+      "mass": "0.585 kg",
+      "photos": [
+        {
+          "asset": "115",
+          "label": "Die"
+        },
+        {
+          "asset": "116",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "rear-frame",
+      "name": "Rear Frame",
+      "dimensions": "427 × 233 × 134",
+      "mass": "1.31 kg",
+      "photos": [
+        {
+          "asset": "127",
+          "label": "CAD view"
+        },
+        {
+          "asset": "128",
+          "label": "CAD view"
+        }
+      ]
+    },
+    {
+      "slug": "cylinder-head-392",
+      "name": "Cylinder Head",
+      "dimensions": "392 × 212 × 131",
+      "mass": "9.61 kg",
+      "photos": [
+        {
+          "asset": "123",
+          "label": "Die"
+        },
+        {
+          "asset": "124",
+          "label": "Casting"
+        }
+      ]
+    }
+  ],
+  "hpdc": [
+    {
+      "slug": "xs-bracket",
+      "name": "XS Bracket",
+      "dimensions": "610 × 208 × 134",
+      "mass": "2.89 kg",
+      "photos": [
+        {
+          "asset": "163",
+          "label": "Die"
+        },
+        {
+          "asset": "164",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "motor-stator",
+      "name": "Motor Stator",
+      "dimensions": "Ø205 × 167",
+      "mass": "1.595 kg",
+      "photos": [
+        {
+          "asset": "159",
+          "label": "Die"
+        },
+        {
+          "asset": "160",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "intake-manifold",
+      "name": "Intake Manifold",
+      "dimensions": "736 × 106 × 91",
+      "mass": "3.56 kg",
+      "photos": [
+        {
+          "asset": "157",
+          "label": "Die"
+        },
+        {
+          "asset": "158",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "pillion-handle",
+      "name": "Pillion Handle",
+      "dimensions": "323 × 159 × 77",
+      "mass": "0.727 kg",
+      "photos": [
+        {
+          "asset": "161",
+          "label": "Die"
+        },
+        {
+          "asset": "162",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "frame-end-housing",
+      "name": "Frame End Housing",
+      "dimensions": "175 × 152 × 97",
+      "mass": "0.396 kg",
+      "photos": [
+        {
+          "asset": "153",
+          "label": "Die"
+        },
+        {
+          "asset": "081",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "cover-magneto-212",
+      "name": "Cover Magneto",
+      "dimensions": "212 × 157 × 85",
+      "mass": "0.723 kg",
+      "photos": [
+        {
+          "asset": "144",
+          "label": "Die"
+        },
+        {
+          "asset": "145",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "bracket",
+      "name": "Bracket",
+      "dimensions": "423 × 181 × 106",
+      "mass": "2.604 kg",
+      "photos": []
+    },
+    {
+      "slug": "ysn-housing",
+      "name": "YSN Housing",
+      "dimensions": "210 × 72 × 55",
+      "mass": "0.490 kg",
+      "photos": []
+    },
+    {
+      "slug": "cover",
+      "name": "Cover",
+      "dimensions": "260 × 167 × 27",
+      "mass": "0.691 kg",
+      "photos": []
+    },
+    {
+      "slug": "tank",
+      "name": "Tank",
+      "dimensions": "260 × 167 × 73",
+      "mass": "1.40 kg",
+      "photos": []
+    },
+    {
+      "slug": "motor-casing",
+      "name": "Motor Casing",
+      "dimensions": "Ø172 × 56",
+      "mass": "0.496 kg",
+      "photos": []
+    },
+    {
+      "slug": "crankcase-256",
+      "name": "Crankcase",
+      "dimensions": "256 × 160 × 219",
+      "mass": "2.05 kg",
+      "photos": []
+    },
+    {
+      "slug": "throttle-body",
+      "name": "Throttle Body",
+      "dimensions": "123 × 119 × 93",
+      "mass": "0.514 kg",
+      "photos": []
+    },
+    {
+      "slug": "ysn-gear-box",
+      "name": "YSN Gear Box",
+      "dimensions": "204 × 84 × 47",
+      "mass": "0.397 kg",
+      "photos": []
+    },
+    {
+      "slug": "crankcase-477",
+      "name": "Crankcase",
+      "dimensions": "477 × 270 × 97",
+      "mass": "3.54 kg",
+      "photos": []
+    },
+    {
+      "slug": "crankcase-358",
+      "name": "Crankcase",
+      "dimensions": "358 × 257 × 88",
+      "mass": "3.05 kg",
+      "photos": []
+    },
+    {
+      "slug": "cylinder-block",
+      "name": "Cylinder Block",
+      "dimensions": "155 × 138 × 77",
+      "mass": "1.29 kg",
+      "photos": [
+        {
+          "asset": "149",
+          "label": "Die"
+        },
+        {
+          "asset": "151",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "cover-magneto-258",
+      "name": "Cover Magneto",
+      "dimensions": "258 × 180 × 70",
+      "mass": "0.782 kg",
+      "photos": [
+        {
+          "asset": "146",
+          "label": "Die"
+        },
+        {
+          "asset": "148",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "6d-rocker-cover",
+      "name": "6D Rocker Cover",
+      "dimensions": "752 × 147 × 83",
+      "mass": "2.45 kg",
+      "photos": [
+        {
+          "asset": "131",
+          "label": "Die"
+        },
+        {
+          "asset": "132",
+          "label": "Casting"
+        }
+      ]
+    },
+    {
+      "slug": "gear-box",
+      "name": "Gear Box",
+      "dimensions": "164 × 145 × 123",
+      "mass": "1.595 kg",
+      "photos": [
+        {
+          "asset": "154",
+          "label": "Die"
+        },
+        {
+          "asset": "156",
+          "label": "Casting"
+        }
+      ]
+    }
+  ]
+}
