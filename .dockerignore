@@ -1,0 +1,14 @@
+.git
+.env*
+.next
+node_modules
+out
+dist
+build
+bin
+obj
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+public/pdf-viewer
+**/.DS_Store

@@ -1,0 +1,17 @@
+services:
+  abhinitee-site:
+    container_name: abhinitee-site
+    build:
+      context: .
+      # Compose loads .env for these build-time settings.
+      args:
+        SITE_ORIGIN: ${SITE_ORIGIN:-}
+        NEXT_PUBLIC_INQUIRY_FORM_ENDPOINT: ${NEXT_PUBLIC_INQUIRY_FORM_ENDPOINT:-}
+        NEXT_PUBLIC_BROCHURE_DOWNLOAD_URL: ${NEXT_PUBLIC_BROCHURE_DOWNLOAD_URL:-}
+    restart: unless-stopped
+    networks:
+      - proxy-net
+
+networks:
+  proxy-net:
+    external: true
