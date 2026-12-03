@@ -28,7 +28,8 @@ export default function Home() {
         <section className="container home-hero">
           <div className="hero-copy">
             <p className="eyebrow hero-eyebrow">Since {company.since}</p>
-            <h1>Die casting<br /> tooling <span>from design to trial</span></h1>
+            <h1 className="hero-slogan">Innovative design <span>built by precision</span></h1>
+            <p className="hero-specialty">Die casting tooling from design to trial</p>
             <p className="hero-description">Two manufacturing units for high-pressure, low-pressure and gravity die casting dies.</p>
             <div className="actions">
               <a className="button button-primary" href={inquiryLink()}><Icon name="message" /> Discuss your project</a>
